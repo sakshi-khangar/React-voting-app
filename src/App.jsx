@@ -12,7 +12,7 @@ function App() {
     Vue : 0
   });
 
-  // vote badhane ka function
+
   const addVote = (tech) => {
     setVotes({
       ...votes,
